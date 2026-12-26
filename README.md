@@ -2,7 +2,7 @@
 
 # Abdulla Al Harun
 
-I build websites with React and Next.js, and APIs with C#/.NET and Node.js. I also study Digital Business at BI Norwegian Business School in Oslo. Before I wrote code, I worked for five years as a project manager for software teams.
+I build websites with React and Next.js, and APIs with C#/.NET and Node.js. I also study Digital Business at BI Norwegian Business School in Oslo. Before I wrote code, I worked for five years as a project manager on mobile phone and software projects.
 
 **Open to internships and roles in software development and digital business in Oslo.**
 
